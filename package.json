@@ -1,0 +1,20 @@
+{
+  "name": "xilian-heart-project",
+  "version": "1.0.0",
+  "description": "一个使用爱心形状展示照片墙的网页项目",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Static website - no build process needed'",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "photo-wall",
+    "heart-shape",
+    "static-website",
+    "javascript",
+    "css"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
