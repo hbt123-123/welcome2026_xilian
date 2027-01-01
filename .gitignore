@@ -7,3 +7,5 @@ node_modules/
 *.swp
 *.swo
 *~
+.uploads/
+preview.png
